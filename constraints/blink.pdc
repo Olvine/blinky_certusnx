@@ -1,0 +1,8 @@
+## Certus-NX Versa board (FPGA-EB-02032, tables 5.1, 7.2 and 7.3).
+create_clock -name clk_25mhz -period 40.000 [get_ports clk_25mhz]
+ldc_set_location -site {F16} [get_ports clk_25mhz]
+ldc_set_location -site {J16} [get_ports btn_n]
+ldc_set_location -site {B3} [get_ports led0_n]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS33} [get_ports clk_25mhz]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS33 PULLMODE=UP} [get_ports btn_n]
+ldc_set_port -iobuf {IO_TYPE=LVCMOS33} [get_ports led0_n]

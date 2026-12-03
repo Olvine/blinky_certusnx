@@ -1,0 +1,4 @@
+Lattice Radiant: 2026.1 (2026.1.0.37.0), Synplify Pro synthesis
+QuestaSim: Questa Lattice OEM Edition 2025.2 (bundled with Radiant)
+Device: LFD2NX-40-8BG256C (Certus-NX, speed grade 8, High-Performance 1.0 V)
+Board: Lattice Certus-NX Versa Evaluation Board (user guide FPGA-EB-02032)

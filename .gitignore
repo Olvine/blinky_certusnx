@@ -1,0 +1,17 @@
+# Radiant project and build output (recreated by scripts/create_project.tcl)
+/build/
+
+# Questa simulation output
+sim/work/
+sim/transcript
+sim/*.wlf
+sim/*.log
+sim/modelsim.ini
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/
+*~
+*.swp
+.DS_Store
